@@ -1,0 +1,5 @@
+# OS metadata
+.DS_Store
+
+# Local logs and profiling output
+*.log
