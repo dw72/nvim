@@ -99,12 +99,6 @@ local servers = {
     root_markers = { 'package.json', 'tsconfig.json', 'jsconfig.json', '.git' },
   },
 
-  gopls = {
-    cmd = { 'gopls' },
-    filetypes = { 'go', 'gomod', 'gowork', 'gotmpl' },
-    root_markers = { 'go.mod', '.git' },
-  },
-
   rust_analyzer = {
     cmd = { 'rust-analyzer' },
     filetypes = { 'rust' },

@@ -41,6 +41,5 @@ the end show the slowest sourced files.
 
 ### DAP scope
 
-DAP is configured for Go only (`dap-go`). If Go debugging is not used, dropping
-the DAP plugins and their Mason integration removes a meaningful amount of
-startup work; otherwise, add debug adapters for the languages actually used.
+The DAP UI and keymaps are generic; no language adapter is currently configured.
+Add an adapter only for a language you intend to debug.

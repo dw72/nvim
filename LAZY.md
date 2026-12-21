@@ -37,7 +37,7 @@ Change `{ src = '...' }` to `{ src = '...', opt = true }` for non-critical plugi
 | `nvim-ansible` |
 | `todo-comments.nvim` |
 | `lazydev.nvim` |
-| DAP stack: `nvim-dap`, `nvim-dap-ui`, `nvim-nio`, `mason-nvim-dap`, `nvim-dap-go` |
+| DAP stack: `nvim-dap`, `nvim-dap-ui`, `nvim-nio`, `mason-nvim-dap` |
 
 ---
 

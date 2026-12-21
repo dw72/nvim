@@ -19,12 +19,11 @@ require('conform').setup {
   end,
   formatters_by_ft = {
     lua = { 'stylua' },
-    python = { 'ruff' },
+    python = { 'ruff_format' },
     javascript = { 'prettier' },
     javascriptreact = { 'prettier' },
     typescript = { 'prettier' },
     typescriptreact = { 'prettier' },
-    go = { 'gofumpt' },
     sh = { 'shfmt' },
     bash = { 'shfmt' },
     yaml = { 'prettier' },

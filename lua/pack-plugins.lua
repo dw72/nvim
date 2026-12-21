@@ -55,7 +55,6 @@ add({
   { src = 'https://github.com/rcarriga/nvim-dap-ui' },
   { src = 'https://github.com/nvim-neotest/nvim-nio' },
   { src = 'https://github.com/jay-babu/mason-nvim-dap.nvim' },
-  { src = 'https://github.com/leoluz/nvim-dap-go' },
 
   -- Indentation guides
   { src = 'https://github.com/lukas-reineke/indent-blankline.nvim' },

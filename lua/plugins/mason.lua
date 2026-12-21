@@ -25,8 +25,6 @@ local ensure_installed = {
   -- Formatters / linters / tools
   'stylua', -- Used to format Lua code
   'ruff', -- Python linter + formatter
-  'black', -- Python formatter
-  'isort', -- Python import sorter
   'prettier', -- JS/TS/YAML/JSON formatter
   'eslint_d', -- JS/TS linter
   'shfmt', -- Shell formatter

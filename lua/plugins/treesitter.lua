@@ -11,7 +11,6 @@ local parsers = {
   'bash',
   'c',
   'diff',
-  'go',
   'html',
   'javascript',
   'json',

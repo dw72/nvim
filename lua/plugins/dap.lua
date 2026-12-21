@@ -1,7 +1,7 @@
 -- Debug Adapter Protocol
 -- See `:help nvim-dap`
 --
--- Lazy-loaded: nvim-dap, dapui, mason-nvim-dap and dap-go are only required
+-- Lazy-loaded: nvim-dap, dapui and mason-nvim-dap are only required
 -- when you press a debugging shortcut (<F5>, <F1>, <F2>, <F3>, <leader>db,
 -- <leader>dB, <F7>). Nothing from this file runs at startup.
 
@@ -21,11 +21,8 @@ local function load_dap()
     -- You can provide additional configuration to the handlers,
     -- see mason-nvim-dap README for more information
     handlers = {},
-    -- You'll need to check that you have the required things installed
-    ensure_installed = {
-      -- Update this to ensure that you have the debuggers for the langs you want
-      -- 'delve',
-    },
+    -- Add Mason adapter package names here for languages you intend to debug.
+    ensure_installed = {},
   }
 
   -- Dap UI setup
@@ -50,14 +47,6 @@ local function load_dap()
   dap.listeners.after.event_initialized['dapui_config'] = dapui.open
   dap.listeners.before.event_terminated['dapui_config'] = dapui.close
   dap.listeners.before.event_exited['dapui_config'] = dapui.close
-
-  -- Install golang specific config
-  require('dap-go').setup {
-    delve = {
-      -- On Windows delve must be run attached or it crashes.
-      detached = vim.fn.has 'win32' == 0,
-    },
-  }
 
   return dap, dapui
 end

@@ -92,5 +92,5 @@ ROADMAP.md           -- architectural ideas and open questions
 - PowerShell Editor Services is configured only on Windows, in `lua/lsp.lua`;
   it requires PowerShell 7 (`pwsh`) and the Mason package, which is included in
   the Windows tool-install list.
-- Language support currently covers Lua, Python, TypeScript/JavaScript, Go,
+- Language support currently covers Lua, Python, TypeScript/JavaScript,
   Rust, Bash, YAML, JSON, Docker, and Ansible.
